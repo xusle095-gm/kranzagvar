@@ -1,0 +1,23 @@
+
+:root{--ink:#1f2a33;--sun:#f5b800;--bg:#eceff1}
+body{background:var(--bg);font-family:"Segoe UI",Arial,sans-serif;color:var(--ink)}
+.topbar{background:#10171d;color:#cfd8dc;font-size:14px;padding:6px 0}.topbar a{color:var(--sun);text-decoration:none}
+.menubar{background:var(--ink);position:sticky;top:0;z-index:50}.menubar .container{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.logo{color:var(--sun);font-size:24px;font-weight:800;text-decoration:none;padding:12px 0}
+.menu{list-style:none;margin:0;padding:0;display:flex}.menu a{display:block;color:#fff;text-decoration:none;padding:16px 14px;border-bottom:4px solid transparent;transition:.2s}
+.menu a:hover,.menu a.active{border-color:var(--sun);background:#2a3944;color:var(--sun)}
+#burger,.burger{display:none}.burger{color:#fff;font-size:30px;cursor:pointer}
+@media(max-width:991px){.burger{display:block}.menu{display:none;flex-direction:column;width:100%}#burger:checked~.menu{display:flex}}
+.hero{background:linear-gradient(120deg,#1f2a33,#34495a);color:#fff;padding:50px 0;overflow:hidden}
+.hero h1{font-weight:800;min-height:110px}.crane-svg{width:100%}
+.arm{animation:lift 4s ease-in-out infinite alternate;transform-origin:120px 156px}.hook{animation:swing 4s ease-in-out infinite alternate}
+.wheel{animation:spin 2s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes lift{to{transform:rotate(-12deg)}}@keyframes swing{from{transform:translateY(0)}to{transform:translateY(70px)}}@keyframes spin{to{transform:rotate(360deg)}}
+.ttl{border-left:8px solid var(--sun);padding-left:12px;margin:30px 0 20px;font-weight:800}
+.box{background:#fff;border-radius:8px;padding:22px;box-shadow:0 2px 8px #0002;transition:.2s}.box:hover{transform:translateY(-5px)}
+.box>i{font-size:38px;color:var(--sun);background:var(--ink);padding:6px 12px;border-radius:8px;display:inline-block;margin-bottom:10px}
+.stats b{display:block;font-size:44px;color:var(--ink)}.stats span{color:#607d8b}
+.authbox{max-width:420px;margin:auto;background:#fff;padding:25px;border-radius:8px}
+.gal{width:100%;height:170px;object-fit:cover}
+footer{background:#10171d;color:#cfd8dc;padding:20px 0}footer a{color:var(--sun)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
